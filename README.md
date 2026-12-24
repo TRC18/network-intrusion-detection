@@ -3,7 +3,6 @@
 Classifying network connections as normal or attack, and identifying the kind of attack.
 
 > Originally a data science course case study, done with help from online resources.
-> I am now revisiting it: cleaning the code, fixing mistakes and documenting it.
 > Work in progress.
 
 ## Problem
