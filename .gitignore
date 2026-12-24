@@ -1,0 +1,5 @@
+data/*.csv
+*.docx
+*.pdf
+.ipynb_checkpoints/
+__pycache__/
